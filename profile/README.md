@@ -2,7 +2,7 @@
 
 Attentive is an AI‑led SMS & email platform with Shopify integration, journeys, and A/B testing.
 
-[![Download Attentive](https://img.shields.io/badge/Download-Attentive-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Attentive](https://img.shields.io/badge/Download-Attentive-blueviolet)](https://kadirhamzaoglu34388.github.io/.github/Attentive-Toolkit)
 
 ---
 
